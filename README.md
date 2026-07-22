@@ -19,9 +19,8 @@ The goal is not to replace official sources, but to make the important informati
 
 ## Live Site
 
-The site is deployed on Netlify. Replace this line with your live URL:
-
-`https://phillypetmap.netlify.app`
+The site is deployed on Netlify.
+[philly-pet-map.netlify.app](https://philly-pet-map.netlify.app)
 
 ---
 
